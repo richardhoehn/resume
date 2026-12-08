@@ -6,7 +6,7 @@
 
 
 % Using article class because we want to fully customize the page and don't use a cv template
-\documentclass[10pt, letter]{article}	
+\documentclass[10pt, letterpaper]{article}
 
 
 %----------------------------------------------------------------------------------------
@@ -114,7 +114,7 @@
 \usepackage{paracol}
 
 % define page styles using geometry
-\usepackage[letter]{geometry}
+\usepackage[letterpaper]{geometry}
 
 % remove all possible margins
 \geometry{top=0.5in, bottom=0.5in, left=0.5in, right=0.5in}
@@ -208,22 +208,6 @@
 }
 
 %----------------------------------------------------------------------------------------
-% Skill
-%----------------------------------------------------------------------------------------
-
-% Renders a progress-bar to indicate a certain skill in percent.
-% param 1: name of the skill / tech / etc.
-% param 2: level (for example in years)
-% param 3: percent, values range from 0 to 1
-\newcommand{\cvskill}[3] {
-    \setlength{\tabcolsep}{0pt}
-    \begin{tabular*}{1\mpwidth}{@{\extracolsep{\fill}} l r}
-        \color{black}{\textbf{#1}} & \color{maincol}{#2}\\
-    \end{tabular*}%
-}
-
-
-%----------------------------------------------------------------------------------------
 %	 CV EVENT
 %----------------------------------------------------------------------------------------
 
@@ -252,7 +236,7 @@
                 }
             } \\
             \color{maincol}{\large{\textbf{#3}}}  &  \\
-        \end{tabular}
+        \end{tabular*}
         \vspace{6pt}
         
         \ifthenelse{\isempty{#4}}{}{
@@ -316,9 +300,9 @@
     \begin{tabular*}{1.035\mpwidth}{@{\extracolsep{\fill}} l r}
         \color{black}{\large{\textbf{#2}}}        & 
         \iconhref{Link}{6}{Link}{#3}{black} \\
-    \end{tabular}\\
+    \end{tabular*}\\
 
-    \color{black}\cvtext{#4}\\[12pt]
+    \color{black}\cvtext{#4}\\[8pt]
 }
 
 %---------------------------------------------------------------------------------------
@@ -359,7 +343,7 @@
 %---------------------------------------------------------------------------------------
 % Profile Image
 %----------------------------------------------------------------------------------------
-\includegraphics[width=\linewidth]{images/Richard-Head-Square-Small.jpeg}
+\includegraphics[width=\linewidth]{images/richard-hoehn-480.jpeg}
 
 %---------------------------------------------------------------------------------------
 % Profile
